@@ -2,8 +2,8 @@
 import os
 
 LINE = (
-    "2026 reviewed: I quit sugar, caffeine, and one group chat in January, "
-    "then celebrated surviving December with cake, espresso, and screenshots."
+    "2026 reviewed: I quit sugar, caffeine, and the group chat in January; "
+    "December found me with cake, espresso, and screenshots."
 )
 
 
